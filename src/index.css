@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+*{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.img{
+    padding-top: 10;
+    background-image: url(./images/wow3.png);
+    background-repeat: no-repeat;
+    background-position: right;
+    
+}
+.imggg{
+    
+background-image: url(./images/bg8.png);
+background-repeat: no-repeat;
+background-position: right;
+background-size: contain;
+}
+button i{
+    font-size: 34px;
+    margin-left: 0;
+    
+    
+    
+}
+i{
+    width: 10px;
+    
+}
