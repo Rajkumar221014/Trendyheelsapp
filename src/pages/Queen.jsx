@@ -23,7 +23,7 @@ const Queen = () => {
               </div>
             </div>
 
-             <div className='  w-96 h-[38rem]'>
+             <div className='  w-96 h-[35rem]'>
                <img className='h-full w-full'  src={img2} alt="" />
               <div className='mt-4 flex justify-between'>
                 <div>
